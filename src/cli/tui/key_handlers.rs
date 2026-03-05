@@ -96,7 +96,7 @@ pub(crate) fn handle_normal_key(view_state: &mut ViewState, code: KeyCode) -> bo
         KeyCode::End => view_state.last(),
         KeyCode::Char(COLLAPSE_SELECTED_CHILDREN_KEY)
         | KeyCode::Char(COLLAPSE_SELECTED_CHILDREN_KEY_ALT) => {
-            view_state.collapse_selected_children()
+            view_state.collapse_selected_children();
         }
         KeyCode::Char(EXPAND_SELECTED_CHILDREN_KEY)
         | KeyCode::Char(EXPAND_SELECTED_CHILDREN_KEY_ALT) => view_state.expand_selected_children(),
